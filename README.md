@@ -46,21 +46,7 @@
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
 ![GNU Make](https://img.shields.io/badge/Make-A42E2B?style=for-the-badge&logo=gnu&logoColor=white)
 
-### Streak
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=luanpotter&theme=tokyonight&hide_border=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=luanpotter&theme=default&hide_border=true" />
-  <img alt="uksoKon's GitHub streak" src="https://github-readme-streak-stats.herokuapp.com/?user=luanpotter&theme=default&hide_border=true" />
-</picture>
-
-### Contribution activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luanpotter/luanpotter/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/luanpotter/luanpotter/output/github-contribution-grid-snake.svg" />
-  <img alt="uksoKon's contribution snake animation" src="https://raw.githubusercontent.com/uksoKon/uksoKon/output/github-contribution-grid-snake.svg" />
-</picture>
 
 ### Elsewhere
 
